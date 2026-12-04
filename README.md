@@ -22,7 +22,7 @@ Outside work it's side projects that start with "I wonder if..." and small tools
 `Flutter` `Dart` `Kotlin` `Android` · *Jun 2026*
 
 **[LLM vs LLM: Connect Four](https://github.com/Ahmed-Shakeel-798/llm_vs_llm_connect_four)** - Competing LLMs in a game of Connect Four.\
-`Python` `LLMs` · *Mar 2026 – Apr 2026*
+`LLMs` `Python` · *Mar 2026 – Apr 2026*
 
 **[YouTube Tweaks](https://github.com/Ahmed-Shakeel-798/youtube-tweaks)** - A lightweight Chrome extension that lets you choose how many videos YouTube shows per row and recolour it with custom themes, all from a cute slider popup.\
 `JavaScript` `Chrome Extension` · *Nov 2026*
