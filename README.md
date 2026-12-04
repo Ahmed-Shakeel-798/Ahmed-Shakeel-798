@@ -13,7 +13,7 @@ Outside work it's side projects that start with "I wonder if..." and small tools
 ## Personal Projects
 
 **[Wiki Search Engine](https://github.com/Ahmed-Shakeel-798/wiki-search-engine)** - A Wikipedia search engine built entirely inside PostgreSQL: BM25 keyword search over 240K+ articles, semantic search with sentence embeddings and an HNSW vector index, and hybrid ranking with weighted Reciprocal Rank Fusion, served through a FastAPI API and a small search page.\
-`Python` `PostgreSQL` `pgvector` `Embeddings` `FastAPI` `Docker` · *Nov 2026 – Dec 2026*
+`Embeddings` `pgvector` `Hybrid Search` `PostgreSQL` `Python` `FastAPI` `Docker` · *Nov 2026 – Dec 2026*
 
 **[Six Degrees of Wikipedia](https://github.com/Ahmed-Shakeel-798/six_degrees_of_wikipedia)** - Distributed breadth-first search with a deterministic, heuristic-guided depth-level ordering.\
 `Node.js` `Redis` `Lua` `Docker` `Distributed Systems` · *Jan 2026*
@@ -22,7 +22,7 @@ Outside work it's side projects that start with "I wonder if..." and small tools
 `Flutter` `Dart` `Kotlin` `Android` · *Jun 2026*
 
 **[LLM vs LLM: Connect Four](https://github.com/Ahmed-Shakeel-798/llm_vs_llm_connect_four)** - Competing LLMs in a game of Connect Four.\
-`Python` `LLMs` · *Mar 2026*
+`Python` `LLMs` · *Mar 2026 – Apr 2026*
 
 **[YouTube Tweaks](https://github.com/Ahmed-Shakeel-798/youtube-tweaks)** - A lightweight Chrome extension that lets you choose how many videos YouTube shows per row and recolour it with custom themes, all from a cute slider popup.\
 `JavaScript` `Chrome Extension` · *Nov 2026*
