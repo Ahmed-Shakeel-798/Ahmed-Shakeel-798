@@ -12,7 +12,7 @@ Outside work it's side projects that start with "I wonder if..." and small tools
 
 ## Personal Projects
 
-**[Wiki Search Engine](https://github.com/Ahmed-Shakeel-798/wiki-search-engine)** - A Wikipedia search engine built entirely inside PostgreSQL: BM25 keyword search over 240K+ articles, semantic search with sentence embeddings and an HNSW vector index, and hybrid ranking with weighted Reciprocal Rank Fusion, and optional cross-encoder reranking, served through a FastAPI API and a small search page. Evaluated on a hand-labelled query set: reranking lifts MRR@10 from 0.59 to 0.74 over plain hybrid search.\
+**[Wiki Search Engine](https://github.com/Ahmed-Shakeel-798/wiki-search-engine)** - A Wikipedia search engine built entirely inside PostgreSQL: BM25 keyword search over 240K+ articles, semantic search with sentence embeddings and an HNSW vector index, and hybrid ranking with weighted Reciprocal Rank Fusion plus optional cross-encoder reranking, served through a FastAPI API and a small search page. Evaluated on a hand-labelled query set: reranking lifts MRR@10 from 0.59 to 0.74 over plain hybrid search.\
 `Embeddings` `pgvector` `Hybrid Search` `Reranking` `PostgreSQL` `Python` `FastAPI` `Docker` · *Nov 2026 – Dec 2026*
 
 **[Six Degrees of Wikipedia](https://github.com/Ahmed-Shakeel-798/six_degrees_of_wikipedia)** - Horizontally scalable distributed search that finds the shortest path between any two Wikipedia articles. A pool of Node workers coordinates through Redis using hand-written atomic Lua scripts for frontier claiming, a sorted-set priority frontier, and pub/sub for cross-worker cancellation, streaming live progress to a React client over SSE.\
